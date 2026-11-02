@@ -1,0 +1,10 @@
+Console.Write("What's your name?: ");
+string name = Console.ReadLine();
+string begruessung = "Hello, " + name + "!";
+Console.WriteLine(begruessung);
+Console.Write("How old are you? ");
+string age = Console.ReadLine();
+int ageNumber = int.Parse(age) + 1;
+Console.WriteLine(name + ", " + "next year you will be " + ageNumber + " years old");
+int ageFive = int.Parse(age) + 5;
+Console.WriteLine(name + ", " + "in 5 years you will be " + ageFive + " years old");

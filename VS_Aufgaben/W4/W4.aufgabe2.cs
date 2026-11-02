@@ -1,0 +1,10 @@
+Console.WriteLine("Wie heisst du?: ");
+string name = Console.ReadLine();
+Console.WriteLine("Hallo, " + name + "!");
+Console.WriteLine(name + "," + " gib bitte erste Zahl: ");
+string firstNumber = Console.ReadLine();
+int interpretFirst = int.Parse(firstNumber);
+Console.WriteLine(name + "," + " gib bitte zweite Zahl: ");
+string secondNumber = Console.ReadLine();
+int interpretSecond = int.Parse(secondNumber);
+Console.WriteLine(interpretFirst + " + " + interpretSecond + " = " + (interpretFirst + interpretSecond));

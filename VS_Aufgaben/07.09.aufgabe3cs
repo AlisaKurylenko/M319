@@ -1,0 +1,5 @@
+Console.Write("Wie alt bist du? ");
+string alter = int.Parse(Console.ReadLine()); 
+int naechstesJahr = alter + 1;
+
+Console.WriteLine("Nächstes Jahr bist du " + naechstesJahr);

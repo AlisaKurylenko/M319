@@ -1,0 +1,14 @@
+Console.WriteLine("Erste Zahl: ");
+string eingabe1 = Console.ReadLine();
+decimal erste = decimal.Parse(eingabe1);
+Console.WriteLine("Zweite Zahl: ");
+string eingabe2 = Console.ReadLine();
+decimal zweite = decimal.Parse(eingabe2);
+decimal adittion = erste + zweite;
+Console.WriteLine("Adittion: " + erste + "+" + zweite + "=" + adittion);
+decimal subtraktion = erste - zweite;
+Console.WriteLine("Subtraktion: " + erste + "-" + zweite + "=" + subtraktion);
+decimal multiplication = erste * zweite;
+Console.WriteLine("Multiplication: " + erste + "*" + zweite + "=" + multiplication);
+decimal division = erste / zweite;
+Console.WriteLine("Multiplication: " + erste + "/" + zweite + "=" + Math.Round(division, 2));
